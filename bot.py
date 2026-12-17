@@ -38,7 +38,7 @@ from bs4 import BeautifulSoup
 # Config — hardcoded, hardcore
 # ---------------------------------------------------------------------------
 
-BOT_TOKEN = "8637169234:AAE-HiAStEb_QgNf8YpNx1Yor5bDJq3959M"  # <- ganti token BotFather lu
+BOT_TOKEN = "8637169234:wfcevevevebeb"  # <- ganti token BotFather lu
 DB_PATH = Path("brute_bot.sqlite3")
 DEFAULT_CONCURRENCY = 25
 DEFAULT_TIMEOUT = 8.0
